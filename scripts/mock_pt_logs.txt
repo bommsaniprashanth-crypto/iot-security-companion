@@ -1,0 +1,5 @@
+%LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+%SYS-5-CONFIG_I: Configured from console by console
+%SSH-5-SSH2_SESSION: SSH2 session assigned for user: admin
+%PORT_SECURITY-2-PSECURE_VIOLATION: Security violation occurred, caused by MAC address 0001.42A1.2345 on port FastEthernet0/2.
+%SEC-3-IPACCESSLOGP: list 101 denied tcp 10.0.0.1(1234) -> 172.16.1.1(80), 1 packet

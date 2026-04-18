@@ -1,0 +1,52 @@
+{
+  "source": "Cisco Packet Tracer — simulated export (replace this file after Simulation → Export in Packet Tracer, or use the in-app bridge defaults)",
+  "exportedAt": "2026-04-02T12:00:00.000Z",
+  "topology": {
+    "router": { "name": "R1-Gateway", "ip": "192.168.1.1" },
+    "switch": { "name": "SW-Core", "ip": "192.168.1.2" },
+    "network": "192.168.10.0/24",
+    "vlanId": "10"
+  },
+  "devices": [
+    {
+      "id": "pt-cam-01",
+      "name": "Lobby IP Camera",
+      "ip": "192.168.10.10",
+      "role": "camera",
+      "type": "smart-home",
+      "online": true,
+      "manufacturer": "Packet Tracer IoT",
+      "firmware": "2.1.0"
+    },
+    {
+      "id": "pt-bulb-01",
+      "name": "Smart Bulb — Living",
+      "ip": "192.168.10.20",
+      "role": "smart-bulb",
+      "type": "smart-home",
+      "online": true,
+      "manufacturer": "Packet Tracer IoT",
+      "firmware": "1.4.2"
+    },
+    {
+      "id": "pt-sensor-01",
+      "name": "Temp & Humidity Sensor",
+      "ip": "192.168.10.30",
+      "role": "sensor",
+      "type": "industrial",
+      "online": true,
+      "manufacturer": "Packet Tracer IoT",
+      "firmware": "3.0.1"
+    },
+    {
+      "id": "pt-laptop-01",
+      "name": "Admin Laptop",
+      "ip": "192.168.10.40",
+      "role": "laptop",
+      "type": "healthcare",
+      "online": true,
+      "manufacturer": "Packet Tracer End Device",
+      "firmware": "11.0"
+    }
+  ]
+}
